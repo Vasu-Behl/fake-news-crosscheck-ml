@@ -1,0 +1,11 @@
+# virtual env and cache
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# big models (ignored)
+models/
+
+# csv data files (ignored)
+*.csv
